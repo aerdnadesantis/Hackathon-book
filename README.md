@@ -26,3 +26,8 @@ the notebooks in order.
 - Data (`data/`) and text: Creative Commons Attribution 4.0 International (CC BY 4.0),
   https://creativecommons.org/licenses/by/4.0/
   If you use the data, please cite Desantis et al. (2020), https://doi.org/10.3389/fnhum.2020.570419
+
+## Funding
+This material was developed within the project CODE (COnfident DEcisions), which has received
+funding from the European Union's Horizon Europe research and innovation programme under the
+Marie Skłodowska-Curie grant agreement No 101119647, https://doi.org/10.3030/101119647
