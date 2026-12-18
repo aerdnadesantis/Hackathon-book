@@ -1,0 +1,19 @@
+# Environment for the decoding hackathon.
+# Create it with:   conda env create -f environment.yml
+# Then activate:    conda activate decoding
+# Exported from the organisers' environment (Python 3.11.14).
+name: decoding
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=2.3
+  - scipy=1.17
+  - scikit-learn=1.8
+  - matplotlib=3.10
+  - pandas=3.0
+  - h5py=3.15
+  - mne-base=1.11
+  - jupyterlab=4.5
+  - ipykernel=6.31
+  - pyriemann=0.12

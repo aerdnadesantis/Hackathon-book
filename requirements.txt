@@ -1,0 +1,12 @@
+# Packages for the decoding hackathon (pip installation, see setup.md).
+# Tested with Python 3.11. Install with:  pip install -r requirements.txt
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+matplotlib==3.10.8
+pandas==3.0.0
+h5py==3.15.1
+mne==1.11.0
+jupyterlab==4.5.2
+ipykernel==6.31.0
+pyriemann==0.12
